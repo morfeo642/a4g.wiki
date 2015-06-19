@@ -11,4 +11,21 @@ Debido a este script, uando el usuario inicia sesión, se da de alta, o cierra s
 * La última parte se encarga de implementar la lógica del panel de logeo y alta de usuario.
 
 
+ajax.js => Es un wrapper de la librería JS
+
+vip.js => Pequeño script que redefine la acción a realizar cuando el usuario cierra sesión (ahora, el usuario sería redireccionado al índice principal)
+Este script es usado en aquellas páginas a las que solo los usuarios logeados pueden acceder (si cierran sesión, no pueden seguir allí)
+
+backdoor.js => Implementan la lógica de la página de backdoor. Cuando el usuario se logea, es redireccionado a la página a la que previamente estaba navegando.
+
+combobox.js => Script creado por  Tkachev Philipp, que permite "crear" combobox editables.
+Se usa en la página de alta de producto.
+
+categorias.js y productos.js => Implementan la lógica en las página de catalogos de categorías y en la página de catálogo de productos.
+
+visor.js => Define la lógica para la página de visualización de un producto. 
+
+
+[Código de los scripts JS](https://github.com/morfeo642/a4g/tree/master/js)
+
 
