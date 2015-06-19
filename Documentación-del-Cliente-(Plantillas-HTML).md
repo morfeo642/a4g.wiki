@@ -34,6 +34,15 @@ Al span que va por encima, se le asigna la clase "overlay", y al contenedor que 
 
 ## Marcas en las plantillas HTML
 Hay dos tipos de marcas: ##marca## y <!-- %%MARCA%% --> algo aqui <!-- FIN%%MARCA%% -->
+Las primeras suelen usarse para reemplazar valores concretos, y las segundas para repetir una estructura N veces (para crear una lista o un tabla dinánmica, por ejemplo), o para hacer código HTML condicional.
+
+### Marcas habituales:
+* USUARIO_LOGEADO => Es una marca que permite que solo se incluya el HTML dentro de las marcas en el documento, cuando el usuario está logeado.
+* USUARIO_ANONIMO => Igual que la anterior, pero para usuarios anónimos.
+* USUARIO_ADMIN => Lo mismo que las anterior, para usuarios administradores.
+
+
+
 
 
 ## Plantillas HTML
