@@ -61,3 +61,4 @@ Las primeras suelen usarse para reemplazar valores concretos, y las segundas par
 * catalogos/productos.html => Es para la página de catálogos de productos.
 
 
+[Código de Plantillas HTML](https://github.com/morfeo642/a4g/tree/master/plantillas)
