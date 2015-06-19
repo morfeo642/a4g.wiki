@@ -3,7 +3,7 @@
 * final_categoria => Guarda datos sobre las categorías de productos
 * final_comentario => Guarda los comentarios realizados por los usuarios sobre los productos
 * final_usuario => Almacena información de los usuarios.
-El campo passwd es un hash generado por el algoritmo sha256, por lo que tendrá 256 caracteres.
+El campo passwd es un hash generado por el algoritmo sha256, por lo que tendrá 64 caracteres (hexadecimales)
 
 * final_producto => Guarda datos de los productos.
 El atributo eliminado es un atributo booleano que indica si el producto fue eliminado por un usuario administrador o no (queremos seguir manteniendo información del producto a pesar de que pudiera haber sido eliminado)
