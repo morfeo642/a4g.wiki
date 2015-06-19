@@ -32,6 +32,9 @@ Al span que va por encima, se le asigna la clase "overlay", y al contenedor que 
 * La clase "error" que da estilo a párrafos o spans que representan un error (poner letras rojas al texto)
 
 
+## Marcas en las plantillas HTML
+Hay dos tipos de marcas: ##marca## y <!-- %%MARCA%% --> algo aqui <!-- FIN%%MARCA%% -->
+
 
 ## Plantillas HTML
 
