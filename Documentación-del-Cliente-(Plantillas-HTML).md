@@ -33,3 +33,19 @@ Al span que va por encima, se le asigna la clase "overlay", y al contenedor que 
 
 
 
+## Plantillas HTML
+
+* index.html => Plantilla para el índice de la web.
+* carrito.html => Plantilla de la página del carrito de la compra del usuario
+* perfil.html => Plantilla de la página de perfil de usuario
+* publicar.html => Plantilla de la página de publicar un nuevo producto.
+* visor.html => Plantilla de la página de visualización de un producto.
+* error.html => Plantilla que sirve para construir la página que se muestra cuando se produce un error interno en el servidor.
+* sitionodisponible.html => Plantilla para la página que verá el usuario cuando accede a un sitio no válido.
+
+* backdoor/login.html => Plantilla que se usa para crear la página que el usuario vé cuando accede a un sitio restringido, estando antes logeado en la web, pero su tiempo de sesión expiró.
+
+* catalogos/categorias.html => Es para la página de catálogos de categorías de productos.
+* catalogos/productos.html => Es para la página de catálogos de productos.
+
+
