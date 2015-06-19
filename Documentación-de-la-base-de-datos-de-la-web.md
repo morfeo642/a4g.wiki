@@ -35,5 +35,5 @@ Es una vista auxiliar para la siguiente.
 # TRIGGERS
 
 Cuando eliminamos una categoría, todos los productos que están en esta, pasan a la categoría "Miscelanea"
-El trigger __final_categoria_eliminada_ actualiza la tabla _final_producto_ de forma que, al eliminarse una categoría, los productos que pertenecían a esa categoría, pasen a formar parte de la categoría Miscelanea (de la misma familia. Es decir, si el producto estaba por ejemplo en la categoría "suelos" de la familia "Texturas", esta pasaría a esta en "Miscelanea" de la familia "Texturas")
+El trigger _final_categoria_eliminada actualiza la tabla final_producto de forma que, al eliminarse una categoría, los productos que pertenecían a esa categoría, pasen a formar parte de la categoría Miscelanea (de la misma familia. Es decir, si el producto estaba por ejemplo en la categoría "suelos" de la familia "Texturas", esta pasaría a esta en "Miscelanea" de la familia "Texturas")
 
