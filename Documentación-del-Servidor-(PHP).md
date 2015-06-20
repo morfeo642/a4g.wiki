@@ -34,3 +34,10 @@ Es un wrapper sobre la función hash de la API de PHP
 
 ## Scripts para la gestión del sistema de archivos.
  
+* scripts/almacen.php => 
+- Cuando se da de alta un producto, categoría o usuario, reserva un directorio en el sistema de archivos, y copia los ficheros(temporales) subidos por el usuario a ese directorio. 
+
+- Tiene métodos que permiten al resto de scripts, saber donde están localizados los ficheros.
+Por ejemplo, en la página de perfil de usuario, se debe mostrar la foto de perfil. 
+El script que gestiona la petición del cliente, llama a uno de los métodos proporcionados por almacen.php, para saber la ruta del fichero de la foto de perfil del usuario. 
+
