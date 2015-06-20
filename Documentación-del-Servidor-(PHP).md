@@ -48,3 +48,18 @@ Son scripts que crean las clases Usuario, Producto, Categoria y Comentario respe
 Estas están definidas en base a sus responsabilidades.
 
 
+### Scripts que gestionan el reemplazo de etiquetas y marcas en las plantillas HTML
+
+* scripts/parser.php => Es un script que toma las plantillas y las procesa para generar el documento final que se le mostrará al usuario 
+
+
+
+## Scripts que procesan las peticiones de los clientes.
+
+* index.php => Gestiona todas las peticiones _GET de la WEB (la petición generada por el cliente al visitar alguna página de la web, es gestionada por este script). Todos los parámtros se pasán vía URL.
+`
+index.php?accion=verPerfil?usuario=pepe06
+index.php?accion=verCategoria&categoria=13&pagina=1&invertir=no&orden=coste
+index.php?accion=verProducto&producto=5
+`
+
