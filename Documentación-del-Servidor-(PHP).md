@@ -56,11 +56,15 @@ Estas están definidas en base a sus responsabilidades.
 
 ## Scripts que procesan las peticiones de los clientes.
 
-* index.php => Gestiona todas las peticiones _GET de la WEB (la petición generada por el cliente al visitar alguna página de la web, es gestionada por este script). Todos los parámtros se pasán vía URL.
+* index.php => Gestiona todas las peticiones _GET de la WEB (cualquiera de las peticiones generada por el cliente al visitar alguna página de la web, es gestionada por este script). Todos los parámtros se pasán vía URL.
 
-**index.php?accion=verPerfil?usuario=pepe06**
-**index.php?accion=verCategoria&categoria=13&pagina=1&invertir=no&orden=coste**
-**index.php?accion=verProducto&producto=5**
+* login.php => Recibe la petición de inicio de sesión de lo usuario. 
+* logout.php => Recibe la petición de cierre de sesión de lo usuario.
+* alta.php => Gestiona las petición de alta de usuario.
+* shopcart.php => Maneja las peticiones de añadir/eliminar productos del carrito de la compra, o hacer el checkout.
+* product.php => Gestiona las peticiones de eliminar/descargar/valorar/comentar un producto.
+(El alta de productos se hace en el index.php)
+* category.php => Gestiona las peticiones de eliminar/renombrar/crear una categoría de productos.
 
-
+Si quiere ver documentación adicional sobre los parámetros que deben pasarse (por _GET o por _POST) a estos scripts, vea el [código fuente](https://github.com/morfeo642/a4g)
 
