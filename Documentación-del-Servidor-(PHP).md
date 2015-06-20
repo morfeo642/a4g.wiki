@@ -42,7 +42,9 @@ Por ejemplo, en la página de perfil de usuario, se debe mostrar la foto de perf
 El script que gestiona la petición del cliente, llama a uno de los métodos proporcionados por almacen.php, para saber la ruta del fichero de la foto de perfil del usuario. 
 
 
-### Otros scripts
+### Scripts que definen la lógica de negocio de la web
 scripts/usuario.php, scripts/producto.php, scripts/categoria.php, scripts/comentario.php 
 Son scripts que crean las clases Usuario, Producto, Categoria y Comentario respectivamente.
-Estas están definidas en base a sus responsabilidades; Definen la lógica de negocio de la página web.
+Estas están definidas en base a sus responsabilidades.
+
+
