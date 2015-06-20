@@ -18,7 +18,7 @@ Además, facilita el control de errores causados por los accesos a la BD; Convie
 * scripts/DBMySQLQueryManager.php => Es el gestor de consultas a la base de datos. Este script realiza todas las consultas a la base de datos.
 
 
-## Scripts de utilidad PHP 
+### Scripts de utilidad PHP 
 
 * scripts/hash.php => Tiene un método que genera un hash de 64 carácteres hexadecimales (256 bits) 
 Es un wrapper sobre la función hash de la API de PHP
@@ -32,7 +32,7 @@ Es un wrapper sobre la función hash de la API de PHP
 * scripts/validador.php => Se encarga de validar los archivos subidos por los usuarios.
 
 
-## Scripts para la gestión del sistema de archivos.
+### Scripts para la gestión del sistema de archivos.
  
 * scripts/almacen.php => 
 - Cuando se da de alta un producto, categoría o usuario, reserva un directorio en el sistema de archivos, y copia los ficheros(temporales) subidos por el usuario a ese directorio. 
@@ -41,3 +41,8 @@ Es un wrapper sobre la función hash de la API de PHP
 Por ejemplo, en la página de perfil de usuario, se debe mostrar la foto de perfil. 
 El script que gestiona la petición del cliente, llama a uno de los métodos proporcionados por almacen.php, para saber la ruta del fichero de la foto de perfil del usuario. 
 
+
+### Otros scripts
+scripts/usuario.php, scripts/producto.php, scripts/categoria.php, scripts/comentario.php 
+Son scripts que crean las clases Usuario, Producto, Categoria y Comentario respectivamente.
+Estas están definidas en base a sus responsabilidades; Definen la lógica de negocio de la página web.
