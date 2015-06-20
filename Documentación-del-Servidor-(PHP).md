@@ -58,8 +58,9 @@ Estas están definidas en base a sus responsabilidades.
 
 * index.php => Gestiona todas las peticiones _GET de la WEB (la petición generada por el cliente al visitar alguna página de la web, es gestionada por este script). Todos los parámtros se pasán vía URL.
 
-`index.php?accion=verPerfil?usuario=pepe06`
-`index.php?accion=verCategoria&categoria=13&pagina=1&invertir=no&orden=coste`
-`index.php?accion=verProducto&producto=5`
+**index.php?accion=verPerfil?usuario=pepe06**
+**index.php?accion=verCategoria&categoria=13&pagina=1&invertir=no&orden=coste**
+**index.php?accion=verProducto&producto=5**
+
 
 
